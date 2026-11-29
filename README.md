@@ -4,8 +4,9 @@ A Flask web app that suggests a recipe from the ingredients you have at home.
 Enter a few items, and the app uses the Google Gemini API to generate a
 recipe name, step-by-step instructions, and a fun fact.
 
-🔗 **Live demo:** <your-render-link>
-*(Hosted on a free tier, so the first load may take about a minute.)*
+🔗 **Live demo:** https://custom-recipe-generator-e5au.onrender.com
+*(Hosted on a free tier, so the first load may take about a minute. if you see a "high demand/unavailable" error from rhe AI server,
+  please try again after a few minutes.)*
 
 ## Features
 
@@ -22,10 +23,6 @@ recipe name, step-by-step instructions, and a fun fact.
 - **Frontend:** HTML, JavaScript (fetch/async), Bootstrap 5
 - **Deployment:** Render
 
-## Screenshot
-
-![App screenshot](screenshot.png)
-
 ## How It Works
 
 1. The user enters ingredients in the form.
@@ -37,8 +34,8 @@ recipe name, step-by-step instructions, and a fun fact.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/<repo-name>.git
-   cd <repo-name>
+   git clone https://github.com/<kittu-sys>/<custom_recipe_generator>.git
+   cd <custom_recipe_generator>
    ```
 2. Create and activate a virtual environment:
    ```bash
@@ -81,4 +78,4 @@ code or committed to the repository.
 
 ## Author
 
-<Your Name> · [GitHub](https://github.com/<your-username>) · [LinkedIn](<your-linkedin-link>)
+kittu-sys · [GitHub](https://github.com/Rupa Yadav) 
