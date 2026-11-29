@@ -5,7 +5,7 @@ Enter a few items, and the app uses the Google Gemini API to generate a
 recipe name, step-by-step instructions, and a fun fact.
 
 🔗 **Live demo:** https://custom-recipe-generator-e5au.onrender.com
-*(Hosted on a free tier, so the first load may take about a minute. if you see a "high demand/unavailable" error from rhe AI server,
+*(Hosted on a free tier, so the first load may take about a minute. if you see a "high demand/unavailable" error from the AI server,
   please try again after a few minutes.)*
 
 ## Features
@@ -34,8 +34,8 @@ recipe name, step-by-step instructions, and a fun fact.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<kittu-sys>/<custom_recipe_generator>.git
-   cd <custom_recipe_generator>
+   git clone https://github.com/Kittu-sys/custom_recipe_generator.git
+   cd custom_recipe_generator
    ```
 2. Create and activate a virtual environment:
    ```bash
@@ -78,4 +78,4 @@ code or committed to the repository.
 
 ## Author
 
-kittu-sys · [GitHub](https://github.com/Rupa Yadav) 
+Rupa Yadav · [GitHub](https://github.com/Kittu-sys) 
